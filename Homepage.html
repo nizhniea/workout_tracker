@@ -12,12 +12,10 @@
 <body>
     <h1>Workout Tracker</h1>
     <button id="back-button">Back</button>
-    <body>
         
     <section id="home-page" class="page">
 
         <div class="menu">
-           <div class="menu">
         <button class="menu-button" id="Start-workout">
             Start Workout
         </button>
@@ -34,24 +32,32 @@
             Workout History
         </button>
 
-    </div>
         </div>
     </section>
 
     <section id="workout-page" class="page">
         <h2>Start Workout</h2>
 
-        <div class="exercise">
-            <input type="text" placeholder="Exercise name">
-            <div class="Set">
-                <input type="number" placeholder="Sets">
-                <input type="number" placeholder="Reps">
+        <div class="exercises">
+            <div class = "exercise">
+                <input type="text" placeholder="Exercise name">
+
+                <div class="sets">
+                    <div class="set">
+                        <input type="number" placeholder="Reps">
+                        <input type="number" placeholder="Weight">
+                    </div>
+                </div>
+
+                <button class="add-set">+ Add Set</button>
 
             </div>
-            <button id="add-set">Add Set</button>
         </div>
+           
+    <button class="add-exercise">+ Add Exercise</button>
+    <button class="save-workout">Save Workout</button>
 
-    </section>
+</section>
 
     <section id="view-workouts-page" class="page">
         <h2>View Workouts</h2>
